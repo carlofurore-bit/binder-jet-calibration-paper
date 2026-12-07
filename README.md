@@ -1,5 +1,7 @@
-# Image-based calibration for binder jetting
+# Optical Calibration and Spatial Risk Mapping in Binder Jetting
 
-[Read the complete paper (PDF)](paper.pdf)
+**Carlo D. Furore**
 
-The paper follows a printed calibration sheet from image orientation and band detection to a spatial map of binder distribution. It examines how that map can be compared with part locations in a 3MF build layout.
+[Read the paper (PDF)](paper.pdf)
+
+The paper presents a jet colour map of calibration-sheet intensity, build-surface maps, 3MF sections at selected heights, and an archived example of how the optical profile changes with cumulative printed volume.
